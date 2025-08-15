@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Index</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="/Style/Index.css">
+</head>
+<body>
+    <header>
+    <div class="navbar">
+        <div class="logo"> <a>Creative</a> </div>
+            <ul class="links">
+                <li><a href="">Home</a></li>
+                    <li><a href="">Women</a></li>
+                    <li><a href="">Men</a></li>
+                    <li><a href="">Children</a></li>
+                    <li><a href="">About Us</a></li>
+            </ul>
+            <a href="" class="action_btn">Get Started</a>
+            <div class="toggle_btn"><i class="fa-solid fa-bars"></i></div>
+    </div>
+
+    
+    <div class="dropdown_menu">
+            <li><a href="">Home</a></li>
+                    <li><a href="">Women</a></li>
+                    <li><a href="">Men</a></li>
+                    <li><a href="">Children</a></li>
+                    <li><a href="">About Us</a></li>
+                    <li><a href="" class="action_btn">Get Started</a></li>
+    </div>
+    </header>
+
+    <main>
+        <section id="hero">
+            <h1>Welcome</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quos laborum aut perspiciatis, cupiditate recusandae, rerum itaque aliquid suscipit voluptas accusantium voluptatem libero quia eum quibusdam quod illum? Asperiores, impedit ipsum!</p>
+        </section>
+    </main>
+
+    <script>
+        const toggleBtn = document.querySelector('.toggle_btn')
+        const dropDownMenu= document.querySelector('.dropdown_menu')
+
+        const toggleBtnIcon= document.querySelector('.toggle_btn i')
+        toggleBtn.onclick = function () {
+            dropDownMenu.classList.toggle('open') /* Flip method. If there is open it removes it, and if there is no open it adds it*/
+            const isOpen = dropDownMenu.classList.contains('open')
+
+            toggleBtnIcon.classList= isOpen ? 'fa-solid fa-xmark':"fa-solid fa-bars"
+        }
+
+    </script>
+</body>
+</html>

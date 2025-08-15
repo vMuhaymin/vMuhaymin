@@ -1,0 +1,187 @@
+body{
+    margin: 0;
+    padding: 0; 
+}
+
+input:focus {
+    outline: none;
+}
+
+.seperation{
+    background-color:  #fafafa;
+
+    width: 30%;           /* covers 30% of the page width */
+    height: 100vh;        /* full viewport height */
+    position: fixed;      /* stays in place while scrolling */
+    top: 0;
+    right: 0;
+}
+.container{
+    margin-top: 40%;
+    height: 50%;
+    top: 0;
+    left: 0;
+
+    position: relative;
+
+
+}
+#SignUp{
+    font-size: 2em;
+    margin-left: 10%;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    transition: 0.5s ease;
+
+}
+
+.Email input{
+    width:75%;
+    height:40px;
+    border-radius: 10px;
+    border: solid 1px rgb(195, 193, 193);
+    box-shadow:  0px 1px  rgb(182, 181, 181) ;
+
+
+    margin-left: 10%;
+    margin-bottom: 10px;
+    margin-right: 10%;
+
+    font-size: large;
+
+    transition: 0.5s ease;
+    z-index:1111 ;
+
+    padding-left: 10px;
+
+}
+
+.Passowrd input{
+    width:75%;
+    height:40px;
+    border-radius: 10px;
+    border: solid 1px rgb(195, 193, 193);
+    box-shadow:  0px 1px  rgb(182, 181, 181) ;
+
+
+    margin-left: 10%;
+    margin-bottom: 10px;
+    margin-right: 10%;
+    user-select: none;
+
+    font-size: large;
+    transition: 0.5s ease;
+    padding-left: 10px;
+}
+.Confirm_Passowrd input{
+        width:75%;
+    height:40px;
+    border-radius: 10px;
+    border: solid 1px rgb(195, 193, 193);
+    box-shadow:  0px 1px  rgb(182, 181, 181) ;
+
+
+    margin-left: 10%;
+    margin-bottom: 10px;
+    margin-right: 10%;
+    user-select: none;
+
+    font-size: large;
+    transition: 0.5s ease;
+    padding-left: 10px;
+}
+
+input:focus{
+    color: rgb(34, 21, 85);
+    border: 2px solid rgb(11, 11, 85);
+}
+
+
+
+button{
+    width:78%;
+    height:45px;
+    border-radius: 10px;
+
+    background-color: #251E4C;
+    margin-left: 10%;
+    margin-bottom: 10px;
+    margin-right: 10%;
+
+    font-size: 1.2em;
+    font: bold;
+    margin-left: 10%;
+    font-family: 'Times New Roman', Times, serif;
+    color: aliceblue;
+    transition: 0.5s ease;
+}
+
+.forgot_pass{
+    margin-left: 10%;
+
+}
+.or-divider {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    margin: 10px 40px;
+}
+
+.or-divider hr {
+    flex: 1;
+    border: none;
+    border-top: 1px solid rgb(178, 177, 177);  /* color of the lines */
+}
+
+.or-divider span {
+    margin: 0 10px;
+    color: rgb(178, 177, 177); /* color of "or" */
+    font-weight: bold;
+}
+
+.account{
+margin-left: 10%;
+    color: rgb(145, 144, 144); /* color of "or" */
+
+}
+
+#Welcome{
+ font-family: 'Times New Roman', Times, serif;
+  position: fixed;
+  top:10px;
+  left:10%;
+  font-size: 3em
+}
+#Welcome-Second{
+    font-family: 'Times New Roman', Times, serif;
+    position: fixed;
+    top:70px;
+    right:71%;
+    font-size: 3em
+}
+#Welcome-Third{
+  position: fixed;
+  right:60%;
+  font-size: 3em
+}
+#Company-name{
+    font-family: 'Times New Roman', Times, serif;
+    position: fixed;
+    top:150px;
+
+    right:60%;
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+#pic1{
+  position: fixed;
+  top:320px;
+  right:50%;
+  width:40%
+}
+
+
+.highlight{
+    color: rgb(228, 184, 82);
+}

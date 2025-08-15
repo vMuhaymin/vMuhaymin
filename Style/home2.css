@@ -1,0 +1,68 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    height: 100vh;
+}
+
+header{
+    position: relative;
+    padding: 10px;
+    margin: 10px;
+}
+
+.ulist{
+    display: flex;
+    gap: 2rem;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 60px;
+    background-color: #3A424A;
+
+    border-radius: 10px;
+    padding:0 10px;
+}
+
+.searchbar{
+    position: absolute;
+    right: 15rem;
+}
+
+.searchbar input{
+    width: 150%;
+}
+
+li {
+    list-style: none;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+}
+
+.toggle_btn{
+    position: absolute;
+    right: 20px;
+    font-size: 1.5em;
+    color: aliceblue;
+}
+
+
+@media (max-width:839px){
+    .navbar .ulist {
+        display: none;
+    }
+    .searchbar{
+        display: none;
+    }
+
+
+
+}
